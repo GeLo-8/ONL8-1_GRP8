@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflections and Insights - ICT and Its Impact on Society</title>
+<style>
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  font-size: 14px;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.content-box {
+  background-color: rgba(30, 58, 95, 0.9);
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 800px;
+}
+
+h1 { margin-bottom: 15px; font-size: 18px; text-align: center; }
+p { margin-bottom: 15px; line-height: 1.6; }
+footer {
+  text-align: center;
+  margin: 20px 0 60px 0;
+  font-size: 13px;
+}
+
+.navbar {
+  background-color: rgba(30, 58, 95, 0.9);
+  padding:10px 0;
+  display:flex;
+  justify-content:space-around;
+  position:fixed;
+  bottom:0;
+  width:100%;
+}
+
+.navbar a {
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+  text-align:center;
+}
+
+/* Accordion/Toggle Styles */
+.accordion-item {
+  background-color: rgba(43,74,115,0.85);
+  margin:10px 0;
+  border-radius:10px;
+  padding: 10px 20px;
+}
+
+.accordion-btn {
+  width: 100%;
+  text-align: left;
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+  background:none;
+  border:none;
+  cursor:pointer;
+  outline:none;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.accordion-btn:hover { color: #00ffff; }
+
+.accordion-content {
+  display: none;
+  margin-top: 10px;
+  color:#e0f7ff;
+}
+</style>
+</head>
+<body>
+
+<div class="content-box">
+<h1>Reflections and Insights on ICT</h1>
+
+<div class="accordion">
+  <div class="accordion-item">
+    <button class="accordion-btn">🤝 Digital Responsibility</button>
+    <div class="accordion-content">
+      <p>Digital responsibility is a shared effort—everyone must act ethically and respectfully online.</p>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <button class="accordion-btn">📈 Continuous Improvement</button>
+    <div class="accordion-content">
+      <p>The challenges in ICT are constantly evolving, so continuous learning and adaptation are crucial.</p>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <button class="accordion-btn">🌟 Collaboration</button>
+    <div class="accordion-content">
+      <p>Collaboration is essential for a safer and more inclusive digital environment.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<footer>Created by Group 8</footer>
+
+<div class="navbar">
+  <a href="index.html">🏠<br>Home</a>
+  <a href="overview.html">📘<br>Overview</a>
+  <a href="challenges.html">⚡<br>Challenges</a>
+  <a href="reflections.html">💡<br>Reflections</a>
+</div>
+
+<script>
+// Simple toggle for OneCompiler
+document.querySelectorAll('.accordion-btn').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const content = btn.nextElementSibling;
+    content.style.display = (content.style.display === "block") ? "none" : "block";
+  });
+});
+</script>
+
+</body>
+</html>
+
